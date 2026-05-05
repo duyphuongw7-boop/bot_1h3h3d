@@ -571,4 +571,4 @@ async def toggle_kill_switch(req: KillSwitchRequest):
     return {"success": True, "kill_switch_active": status}
 
 if __name__ == "__main__":
-    uvicorn.run(app, host="0.0.0.0", port=5001, log_level="warning")
+    uvicorn.run(app, host="0.0.0.0", port=5003, log_level="warning")
